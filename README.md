@@ -156,3 +156,10 @@ Screenshots can be added here after running the app locally.
 - Change a user's role to `admin` in MongoDB, log back in, and open `/admin`.
 - Create, edit, and delete a product from the admin products page.
 - Place a customer order, then update its status from the admin orders page.
+
+## Support
+
+If you find this project useful, please consider starring the repository.  
+It helps support the project and shows employers/other developers that the work is useful.
+
+You are free to fork the project for learning purposes. Please keep the license and attribution intact.
